@@ -1,0 +1,6 @@
+{
+    "title": "TopStats Analytics",
+    "type": "tool",
+    "tags": ["fun", "roleplay"],
+    "ignore": [".git*", "*.md", "LICENSE", ".luacheckrc"]
+}
